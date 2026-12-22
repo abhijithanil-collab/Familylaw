@@ -1,0 +1,51 @@
+Order ID,Customer Name,Payment Method,Payment Details,Address,Email,Order Status
+ORD0001,Emma Johnson,Card - Visa,****4823,"101 Main St, Austin, TX",emma.johnson@email.com,Delivered
+ORD0002,Lucas Smith,COD,,"23 Elm Dr, Boston, MA",lucas.smith@email.com,In Shipping
+ORD0003,Sophia Williams,Card - Mastercard,****8815,"445 Oak Ln, Denver, CO",sophia.w@email.com,Return Initiated
+ORD0004,Ethan Brown,Card - Visa,****1742,"77 Pine Rd, Seattle, WA",ethan.b@email.com,Refund in Progress
+ORD0005,Amelia Davis,COD,,"210 Willow Ave, Miami, FL",amelia.d@email.com,Delivered
+ORD0006,Mason Wilson,Card - Mastercard,****6610,"14 Maple St, Chicago, IL",mason.w@email.com,In Shipping
+ORD0007,Olivia Taylor,Card - Visa,****4391,"199 Lakeview Blvd, Dallas, TX",olivia.t@email.com,Delivered
+ORD0008,Liam Anderson,COD,,"62 River Rd, Denver, CO",liam.a@email.com,Refund in Progress
+ORD0009,Ava Thomas,Card - Mastercard,****0267,"303 Cedar Ct, Phoenix, AZ",ava.t@email.com,Return Initiated
+ORD0010,Michael White,Card - Visa,****3598,"83 Birch Ave, Orlando, FL",michael.w@email.com,Delivered
+ORD0011,Mia Martin,COD,,"6 Sycamore Dr, San Jose, CA",mia.m@email.com,In Shipping
+ORD0012,Benjamin Lee,Card - Mastercard,****4052,"500 Aspen Way, Las Vegas, NV",ben.lee@email.com,Delivered
+ORD0013,Charlotte Harris,Card - Visa,****8834,"279 Redwood Pl, Raleigh, NC",charlotte.h@email.com,Refund in Progress
+ORD0014,Henry Clark,COD,,"24 Evergreen Rd, Houston, TX",henry.c@email.com,Delivered
+ORD0015,Harper Lewis,Card - Visa,****9173,"22 Spruce Ln, Cleveland, OH",harper.l@email.com,Return Initiated
+ORD0016,Jack Hall,Card - Mastercard,****8405,"350 Forest Rd, San Diego, CA",jack.h@email.com,In Shipping
+ORD0017,Ella Allen,COD,,"120 Poplar Ave, Nashville, TN",ella.a@email.com,Delivered
+ORD0018,Alexander Young,Card - Visa,****2286,"470 Dogwood Dr, Chicago, IL",alex.y@email.com,In Shipping
+ORD0019,Grace King,Card - Mastercard,****5519,"92 Apple St, Atlanta, GA",grace.k@email.com,Return Initiated
+ORD0020,Samuel Wright,COD,,"550 Magnolia Blvd, Austin, TX",sam.w@email.com,Refund in Progress
+ORD0021,Zoe Scott,Card - Visa,****1637,"10 Ironwood Ct, Richmond, VA",zoe.s@email.com,Delivered
+ORD0022,Daniel Baker,COD,,"100 Willow St, San Francisco, CA",daniel.b@email.com,Delivered
+ORD0023,Lily Rodriguez,Card - Mastercard,****0948,"284 Spruce Dr, New York, NY",lily.r@email.com,Return Initiated
+ORD0024,Matthew Perez,Card - Visa,****6721,"33 Cedar Ave, Minneapolis, MN",matt.p@email.com,In Shipping
+ORD0025,Chloe Nelson,COD,,"400 Pine Ln, Tucson, AZ",chloe.n@email.com,Delivered
+ORD0026,Carter Rivera,Card - Mastercard,****0362,"15 Maple Dr, Irvine, CA",carter.r@email.com,Refund in Progress
+ORD0027,Abigail Gomez,Card - Visa,****7814,"74 Oak St, Indianapolis, IN",abigail.g@email.com,Delivered
+ORD0028,Owen Torres,COD,,"217 Redwood Ave, Salt Lake City, UT",owen.t@email.com,In Shipping
+ORD0029,Emily Ramirez,Card - Mastercard,****2057,"812 Elm Cir, Charlotte, NC",emily.r@email.com,Return Initiated
+ORD0030,Jacob Murphy,Card - Visa,****3461,"176 Cherry Ct, Portland, OR",jacob.m@email.com,Delivered
+ORD0031,Madison Price,COD,,"35 Oak Lane, Louisville, KY",madison.p@email.com,Delivered
+ORD0032,William Brooks,Card - Mastercard,****5903,"11 Pine St, Fresno, CA",william.b@email.com,Refund in Progress
+ORD0033,Isla Stewart,Card - Visa,****7286,"18 Maple Ave, Oklahoma City, OK",isla.s@email.com,In Shipping
+ORD0034,James Evans,COD,,"64 Cedar Dr, Boise, ID",james.e@email.com,Return Initiated
+ORD0035,Evelyn Morris,Card - Mastercard,****4019,"250 Birch Rd, Tampa, FL",evelyn.m@email.com,Delivered
+ORD0036,Aiden Peterson,Card - Visa,****8642,"40 Willow Ct, San Antonio, TX",aiden.p@email.com,In Shipping
+ORD0037,Scarlett Cooper,COD,,"89 Pine Ave, Kansas City, MO",scarlett.c@email.com,Delivered
+ORD0038,David Bailey,Card - Mastercard,****7173,"26 Spruce Blvd, Sacramento, CA",david.b@email.com,Return Initiated
+ORD0039,Victoria Reed,Card - Visa,****5568,"560 Oak Lane, Albuquerque, NM",victoria.r@email.com,Refund in Progress
+ORD0040,Logan Bell,COD,,"82 Maple Rd, Tulsa, OK",logan.b@email.com,Delivered
+ORD0041,Penelope Turner,Card - Mastercard,****6294,"721 Cherry St, Spokane, WA",penelope.t@email.com,Delivered
+ORD0042,Ethan Parker,Card - Visa,****1950,"900 Redwood Dr, Columbus, OH",ethan.p@email.com,In Shipping
+ORD0043,Aria Sanchez,COD,,"51 Elm Circle, Baltimore, MD",aria.s@email.com,Return Initiated
+ORD0044,Mason Collins,Card - Mastercard,****4837,"37 Oak Ave, Raleigh, NC",mason.c@email.com,Delivered
+ORD0045,Layla Foster,Card - Visa,****3706,"10 Sycamore Lane, Omaha, NE",layla.f@email.com,Refund in Progress
+ORD0046,Elijah Edwards,COD,,"20 Cedar Ct, St. Paul, MN",elijah.e@email.com,Delivered
+ORD0047,Hannah Campbell,Card - Mastercard,****2415,"84 Birch St, Jacksonville, FL",hannah.c@email.com,Return Initiated
+ORD0048,Oliver Bennett,Card - Visa,****8629,"55 Willow Ave, Madison, WI",oliver.b@email.com,Delivered
+ORD0049,Sienna Gray,COD,,"9 Oak Rd, Grand Rapids, MI",sienna.g@email.com,In Shipping
+ORD0050,Isaac Phillips,Card - Mastercard,****7541,"184 Maple Dr, Hartford, CT",isaac.p@email.com,Delivered
